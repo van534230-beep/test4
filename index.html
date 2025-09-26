@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <title>Si Sang</title>
+</head>
+<body>
+    <div class="main-container">
+        <!-- Header -->
+        <table class="header-table" >
+            <tr>
+                <td style="text-align: center;">
+                    <div class="header-logo">
+                        Jackson<br>Electronics
+                    </div>
+                </td>
+            </tr>
+        </table>
+        
+        <div class="form-title">Registration Form</div>
+        <div class="form-subtitle">Register your Jackson Electronics product here</div>
+        
+        <!-- Main Form Table -->
+        <table class="form-table">
+            <!-- Name Row -->
+            <tr>
+                <td class="label-cell">First Name:</td>
+                <td><input type="text" class="input-medium"></td>
+                <td class="label-cell">Last Name:</td>
+                <td><input type="text" class="input-medium"></td>
+            </tr>
+            
+            <!-- Address 1 -->
+            <tr>
+                <td class="label-cell">Address #1:</td>
+                <td colspan="3"><input type="text" class="input-long"></td>
+            </tr>
+            
+            <!-- Address 2 -->
+            <tr>
+                <td class="label-cell">Address #2:</td>
+                <td colspan="3"><input type="text" class="input-long"></td>
+            </tr>
+            
+            <!-- City, State, Zip -->
+            <tr>
+                <td class="label-cell">City:</td>
+                <td><input type="text" class="input-medium"></td>
+                <td class="label-cell">State:</td>
+                <td><input type="text" class="input-short"></td>
+                <td class="label-cell">Zip:</td>
+                <td><input type="text" class="input-short"></td>
+            </tr>
+            
+            <!-- Country -->
+            <tr>
+                <td class="label-cell">Country:</td>
+                <td><input type="text" value="United States" class="input-country"></td>
+            </tr>
+            
+            <!-- Separator -->
+            <tr class="separator-row">
+                <td colspan="6">
+                    <div class="separator-line"></div>
+                </td>
+            </tr>
+            
+            <!-- Product -->
+            <tr>
+                <td class="label-cell">Product:</td>
+                <td colspan="3">
+                    <select name="product">
+                        <option>ScanMaster</option>
+                        <option>Product 1</option>
+                        <option>Product 2</option>
+                        <option>Product 3</option>
+                    </select>
+                </td>
+            </tr>
+            
+            <!-- Date Purchased -->
+            <tr>
+                <td class="label-cell">Date Purchased:</td>
+                <td colspan="3"><input type="text" class="input-medium"></td>
+            </tr>
+            
+            <!-- Serial # -->
+            <tr>
+                <td class="label-cell">Serial #:</td>
+                <td colspan="3"><input type="text" class="input-medium"></td>
+            </tr>
+            
+            <!-- Used for -->
+            <tr>
+                <td class="label-cell">Used for:</td>
+                <td class="radio-checkbox-cell">
+                    <input type="radio" name="used_for" value="home"> Home
+                </td>
+                <td class="radio-checkbox-cell">
+                    <input type="radio" name="used_for" value="educational"> Educational Institution
+                </td>
+            </tr>
+            
+            <tr>
+                <td></td>
+                <td class="radio-checkbox-cell">
+                    <input type="radio" name="used_for" value="business"> Business
+                </td>
+                <td class="radio-checkbox-cell">
+                    <input type="radio" name="used_for" value="other"> Other
+                </td>
+            </tr>
+            
+            <tr>
+                <td></td>
+                <td class="radio-checkbox-cell">
+                    <input type="radio" name="used_for" value="government"> Government
+                </td>
+            </tr>
+            
+            <!-- System -->
+            <tr>
+                <td class="label-cell">System (check all that apply):</td>
+                <td class="radio-checkbox-cell">
+                    <input type="checkbox" name="system" value="windows"> Windows
+                </td>
+                <td class="radio-checkbox-cell">
+                    <input type="checkbox" name="system" value="unix"> UNIX
+                </td>
+            </tr>
+            
+            <tr>
+                <td></td>
+                <td class="radio-checkbox-cell">
+                    <input type="checkbox" name="system" value="macintosh"> Macintosh
+                </td>
+                <td class="radio-checkbox-cell">
+                    <input type="checkbox" name="system" value="other"> Other
+                </td>
+            </tr>
+            
+            <!-- Separator -->
+            <tr class="separator-row">
+                <td colspan="6">
+                    <div class="separator-line"></div>
+                </td>
+            </tr>
+            
+            <!-- Comments -->
+            <tr>
+                <td class="label-cell" style="vertical-align: top;">Comments?:</td>
+                <td colspan="5">
+                    <textarea name="comments" placeholder=""></textarea>
+                </td>
+            </tr>
+            
+            <!-- Buttons -->
+            <tr>
+                <td colspan="6" class="button-cell">
+                    <button type="submit">Click to register</button>
+                    <button type="button">Click to cancel</button>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>
